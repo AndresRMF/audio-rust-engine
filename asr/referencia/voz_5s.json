@@ -1,0 +1,183 @@
+{
+ "texto": "El que necesitaba dos tarjetas quedó once puntos atrás.",
+ "textos_por_trozo": [
+  "El que necesitaba dos tarjetas quedó once puntos atrás."
+ ],
+ "audio_chunk_index": [
+  [
+   0,
+   null
+  ]
+ ],
+ "palabras": [
+  {
+   "text": "El",
+   "timestamp": [
+    0.1,
+    0.22
+   ]
+  },
+  {
+   "text": "que",
+   "timestamp": [
+    0.22,
+    0.32
+   ]
+  },
+  {
+   "text": "necesitaba",
+   "timestamp": [
+    0.32,
+    0.93
+   ]
+  },
+  {
+   "text": "dos",
+   "timestamp": [
+    0.98,
+    1.18
+   ]
+  },
+  {
+   "text": "tarjetas",
+   "timestamp": [
+    1.18,
+    1.87
+   ]
+  },
+  {
+   "text": "quedó",
+   "timestamp": [
+    2.21,
+    2.48
+   ]
+  },
+  {
+   "text": "once",
+   "timestamp": [
+    2.53,
+    2.85
+   ]
+  },
+  {
+   "text": "puntos",
+   "timestamp": [
+    2.85,
+    3.25
+   ]
+  },
+  {
+   "text": "atrás.",
+   "timestamp": [
+    3.25,
+    3.76
+   ]
+  }
+ ],
+ "prompt_tokens": [
+  "▁",
+  "<|startofcontext|>",
+  "<|startoftranscript|>",
+  "<|pnc|>",
+  "<|verbatim|>",
+  "<|es|>"
+ ],
+ "formas": {
+  "audio": [
+   80000
+  ],
+  "input_features": [
+   1,
+   501,
+   128
+  ],
+  "attention_mask": [
+   1,
+   501
+  ],
+  "decoder_input_ids": [
+   1,
+   6
+  ],
+  "enc.subsampler": [
+   1,
+   63,
+   1280
+  ],
+  "enc.layer00": [
+   1,
+   63,
+   1280
+  ],
+  "enc.layer01": [
+   1,
+   63,
+   1280
+  ],
+  "enc.layer02": [
+   1,
+   63,
+   1280
+  ],
+  "enc.layer08": [
+   1,
+   63,
+   1280
+  ],
+  "enc.layer23": [
+   1,
+   63,
+   1280
+  ],
+  "enc.layer24": [
+   1,
+   63,
+   1280
+  ],
+  "enc.layer35": [
+   1,
+   63,
+   1280
+  ],
+  "enc.layer47": [
+   1,
+   63,
+   1280
+  ],
+  "enc.out": [
+   1,
+   63,
+   1280
+  ],
+  "enc.out_mask": [
+   1,
+   63
+  ],
+  "proyector": [
+   1,
+   63,
+   1024
+  ],
+  "tokens": [
+   1,
+   24
+  ],
+  "logits": [
+   1,
+   24,
+   16384
+  ],
+  "alineacion.word_boundary_logits": [
+   1,
+   501,
+   2
+  ],
+  "alineacion.word_timestamp_logits": [
+   1,
+   63,
+   14965
+  ]
+ },
+ "dtype_modelo": "bfloat16",
+ "dither": 0.0
+}

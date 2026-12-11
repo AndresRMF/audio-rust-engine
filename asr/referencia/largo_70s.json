@@ -1,0 +1,1432 @@
+{
+ "texto": "Ocupa casi 22 gigas en la RAM. En el video anterior vimos que pasar 10 gigas de un modelo a la RAM costaba un 40% de velocidad. Esta tabla, en cambio, está hecha para vivir fuera. Algo que aprendí armándolo. Las pruebas también se equivocan. Revisando, encontré pruebas que exigían detalles que el ticket nunca pidió, como el nombre exacto de un filtro. Las corregí y volví a calificar todo a ciegas. El resultado, según las pruebas automáticas, los tres pasan entre 92 y 97. Pero cuando un revisor lee el código, todos bajan. Haiku queda en 86.7, Sonnet en 85, y Quen 4 en 79. Bueno, salió Quen 4, y esta vez sí lo puse frente a frente con Haiku y con Sonnet. Ahora, este video tiene otras reglas. En el anterior me puse un límite estricto: todo dentro de una tarjeta de 32 GB, nada en la RAM. Aquí no, porque una parte de Quen Quen 4 está diseñada para vivir fuera de la tarjeta. En un momento te explico por qué eso no es hacer trampa. El resultado lo medí. Con 131.000 tokens.",
+ "textos_por_trozo": [
+  "Ocupa casi 22 gigas en la RAM. En el video anterior vimos que pasar 10 gigas de un modelo a la RAM costaba un 40% de velocidad. Esta tabla, en cambio, está hecha para vivir fuera. Algo que aprendí armándolo. Las pruebas también se equivocan. Revisando, encontré pruebas que exigían detalles que el ticket nunca pidió, como el nombre exacto de un filtro. Las corregí y volví a calificar todo a ciegas. El resultado, según las pruebas automáticas, los tres pasan entre 92 y 97.",
+  "Pero cuando un revisor lee el código, todos bajan. Haiku queda en 86.7, Sonnet en 85, y Quen 4 en 79. Bueno, salió Quen 4, y esta vez sí lo puse frente a frente con Haiku y con Sonnet. Ahora, este video tiene otras reglas. En el anterior me puse un límite estricto: todo dentro de una tarjeta de 32 GB, nada en la RAM. Aquí no, porque una parte de Quen Quen 4 está diseñada para vivir fuera de la tarjeta. En un momento te explico por qué eso no es hacer trampa.",
+  "El resultado lo medí. Con 131.000 tokens."
+ ],
+ "audio_chunk_index": [
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   0,
+   2
+  ]
+ ],
+ "palabras": [
+  {
+   "text": "Ocupa",
+   "timestamp": [
+    0.0,
+    0.32
+   ]
+  },
+  {
+   "text": "casi",
+   "timestamp": [
+    0.32,
+    0.62
+   ]
+  },
+  {
+   "text": "22",
+   "timestamp": [
+    0.62,
+    1.07
+   ]
+  },
+  {
+   "text": "gigas",
+   "timestamp": [
+    1.12,
+    1.42
+   ]
+  },
+  {
+   "text": "en",
+   "timestamp": [
+    1.42,
+    1.52
+   ]
+  },
+  {
+   "text": "la",
+   "timestamp": [
+    1.52,
+    1.63
+   ]
+  },
+  {
+   "text": "RAM.",
+   "timestamp": [
+    1.63,
+    1.9
+   ]
+  },
+  {
+   "text": "En",
+   "timestamp": [
+    2.39,
+    2.49
+   ]
+  },
+  {
+   "text": "el",
+   "timestamp": [
+    2.49,
+    2.61
+   ]
+  },
+  {
+   "text": "video",
+   "timestamp": [
+    2.61,
+    2.86
+   ]
+  },
+  {
+   "text": "anterior",
+   "timestamp": [
+    2.87,
+    3.36
+   ]
+  },
+  {
+   "text": "vimos",
+   "timestamp": [
+    3.36,
+    3.63
+   ]
+  },
+  {
+   "text": "que",
+   "timestamp": [
+    3.63,
+    3.73
+   ]
+  },
+  {
+   "text": "pasar",
+   "timestamp": [
+    3.73,
+    4.07
+   ]
+  },
+  {
+   "text": "10",
+   "timestamp": [
+    4.12,
+    4.37
+   ]
+  },
+  {
+   "text": "gigas",
+   "timestamp": [
+    4.38,
+    4.72
+   ]
+  },
+  {
+   "text": "de",
+   "timestamp": [
+    4.72,
+    4.79
+   ]
+  },
+  {
+   "text": "un",
+   "timestamp": [
+    4.79,
+    4.94
+   ]
+  },
+  {
+   "text": "modelo",
+   "timestamp": [
+    4.94,
+    5.29
+   ]
+  },
+  {
+   "text": "a",
+   "timestamp": [
+    5.29,
+    5.36
+   ]
+  },
+  {
+   "text": "la",
+   "timestamp": [
+    5.36,
+    5.48
+   ]
+  },
+  {
+   "text": "RAM",
+   "timestamp": [
+    5.48,
+    5.76
+   ]
+  },
+  {
+   "text": "costaba",
+   "timestamp": [
+    6.02,
+    6.37
+   ]
+  },
+  {
+   "text": "un",
+   "timestamp": [
+    6.37,
+    6.48
+   ]
+  },
+  {
+   "text": "40%",
+   "timestamp": [
+    6.48,
+    6.87
+   ]
+  },
+  {
+   "text": "de",
+   "timestamp": [
+    7.36,
+    7.45
+   ]
+  },
+  {
+   "text": "velocidad.",
+   "timestamp": [
+    7.45,
+    8.02
+   ]
+  },
+  {
+   "text": "Esta",
+   "timestamp": [
+    8.48,
+    8.72
+   ]
+  },
+  {
+   "text": "tabla,",
+   "timestamp": [
+    8.72,
+    9.04
+   ]
+  },
+  {
+   "text": "en",
+   "timestamp": [
+    9.04,
+    9.16
+   ]
+  },
+  {
+   "text": "cambio,",
+   "timestamp": [
+    9.16,
+    9.59
+   ]
+  },
+  {
+   "text": "está",
+   "timestamp": [
+    9.88,
+    10.14
+   ]
+  },
+  {
+   "text": "hecha",
+   "timestamp": [
+    10.14,
+    10.4
+   ]
+  },
+  {
+   "text": "para",
+   "timestamp": [
+    10.4,
+    10.62
+   ]
+  },
+  {
+   "text": "vivir",
+   "timestamp": [
+    10.62,
+    10.89
+   ]
+  },
+  {
+   "text": "fuera.",
+   "timestamp": [
+    10.89,
+    11.3
+   ]
+  },
+  {
+   "text": "Algo",
+   "timestamp": [
+    13.75,
+    13.99
+   ]
+  },
+  {
+   "text": "que",
+   "timestamp": [
+    13.99,
+    14.08
+   ]
+  },
+  {
+   "text": "aprendí",
+   "timestamp": [
+    14.08,
+    14.44
+   ]
+  },
+  {
+   "text": "armándolo.",
+   "timestamp": [
+    14.44,
+    15.02
+   ]
+  },
+  {
+   "text": "Las",
+   "timestamp": [
+    15.35,
+    15.54
+   ]
+  },
+  {
+   "text": "pruebas",
+   "timestamp": [
+    15.54,
+    15.87
+   ]
+  },
+  {
+   "text": "también",
+   "timestamp": [
+    15.87,
+    16.16
+   ]
+  },
+  {
+   "text": "se",
+   "timestamp": [
+    16.16,
+    16.25
+   ]
+  },
+  {
+   "text": "equivocan.",
+   "timestamp": [
+    16.25,
+    16.78
+   ]
+  },
+  {
+   "text": "Revisando,",
+   "timestamp": [
+    17.21,
+    17.82
+   ]
+  },
+  {
+   "text": "encontré",
+   "timestamp": [
+    17.82,
+    18.25
+   ]
+  },
+  {
+   "text": "pruebas",
+   "timestamp": [
+    18.25,
+    18.64
+   ]
+  },
+  {
+   "text": "que",
+   "timestamp": [
+    18.64,
+    18.76
+   ]
+  },
+  {
+   "text": "exigían",
+   "timestamp": [
+    18.76,
+    19.24
+   ]
+  },
+  {
+   "text": "detalles",
+   "timestamp": [
+    19.24,
+    19.78
+   ]
+  },
+  {
+   "text": "que",
+   "timestamp": [
+    19.78,
+    19.94
+   ]
+  },
+  {
+   "text": "el",
+   "timestamp": [
+    19.94,
+    20.06
+   ]
+  },
+  {
+   "text": "ticket",
+   "timestamp": [
+    20.06,
+    20.44
+   ]
+  },
+  {
+   "text": "nunca",
+   "timestamp": [
+    20.44,
+    20.72
+   ]
+  },
+  {
+   "text": "pidió,",
+   "timestamp": [
+    20.72,
+    21.11
+   ]
+  },
+  {
+   "text": "como",
+   "timestamp": [
+    21.47,
+    21.67
+   ]
+  },
+  {
+   "text": "el",
+   "timestamp": [
+    21.67,
+    21.77
+   ]
+  },
+  {
+   "text": "nombre",
+   "timestamp": [
+    21.77,
+    22.02
+   ]
+  },
+  {
+   "text": "exacto",
+   "timestamp": [
+    22.02,
+    22.46
+   ]
+  },
+  {
+   "text": "de",
+   "timestamp": [
+    22.46,
+    22.52
+   ]
+  },
+  {
+   "text": "un",
+   "timestamp": [
+    22.52,
+    22.63
+   ]
+  },
+  {
+   "text": "filtro.",
+   "timestamp": [
+    22.63,
+    23.09
+   ]
+  },
+  {
+   "text": "Las",
+   "timestamp": [
+    23.52,
+    23.71
+   ]
+  },
+  {
+   "text": "corregí",
+   "timestamp": [
+    23.71,
+    24.22
+   ]
+  },
+  {
+   "text": "y",
+   "timestamp": [
+    24.71,
+    24.8
+   ]
+  },
+  {
+   "text": "volví",
+   "timestamp": [
+    24.81,
+    25.06
+   ]
+  },
+  {
+   "text": "a",
+   "timestamp": [
+    25.06,
+    25.12
+   ]
+  },
+  {
+   "text": "calificar",
+   "timestamp": [
+    25.12,
+    25.66
+   ]
+  },
+  {
+   "text": "todo",
+   "timestamp": [
+    25.66,
+    25.93
+   ]
+  },
+  {
+   "text": "a",
+   "timestamp": [
+    25.93,
+    26.0
+   ]
+  },
+  {
+   "text": "ciegas.",
+   "timestamp": [
+    26.0,
+    26.54
+   ]
+  },
+  {
+   "text": "El",
+   "timestamp": [
+    26.96,
+    27.1
+   ]
+  },
+  {
+   "text": "resultado,",
+   "timestamp": [
+    27.1,
+    27.72
+   ]
+  },
+  {
+   "text": "según",
+   "timestamp": [
+    28.15,
+    28.45
+   ]
+  },
+  {
+   "text": "las",
+   "timestamp": [
+    28.45,
+    28.63
+   ]
+  },
+  {
+   "text": "pruebas",
+   "timestamp": [
+    28.63,
+    28.97
+   ]
+  },
+  {
+   "text": "automáticas,",
+   "timestamp": [
+    28.97,
+    29.78
+   ]
+  },
+  {
+   "text": "los",
+   "timestamp": [
+    30.18,
+    30.34
+   ]
+  },
+  {
+   "text": "tres",
+   "timestamp": [
+    30.34,
+    30.57
+   ]
+  },
+  {
+   "text": "pasan",
+   "timestamp": [
+    30.57,
+    30.9
+   ]
+  },
+  {
+   "text": "entre",
+   "timestamp": [
+    30.9,
+    31.12
+   ]
+  },
+  {
+   "text": "92",
+   "timestamp": [
+    31.12,
+    31.89
+   ]
+  },
+  {
+   "text": "y",
+   "timestamp": [
+    32.02,
+    32.1
+   ]
+  },
+  {
+   "text": "97.",
+   "timestamp": [
+    32.1,
+    32.9
+   ]
+  },
+  {
+   "text": "Pero",
+   "timestamp": [
+    33.37,
+    33.55
+   ]
+  },
+  {
+   "text": "cuando",
+   "timestamp": [
+    33.55,
+    33.8
+   ]
+  },
+  {
+   "text": "un",
+   "timestamp": [
+    33.8,
+    33.98
+   ]
+  },
+  {
+   "text": "revisor",
+   "timestamp": [
+    33.98,
+    34.37
+   ]
+  },
+  {
+   "text": "lee",
+   "timestamp": [
+    34.37,
+    34.54
+   ]
+  },
+  {
+   "text": "el",
+   "timestamp": [
+    34.54,
+    34.65
+   ]
+  },
+  {
+   "text": "código,",
+   "timestamp": [
+    34.65,
+    35.16
+   ]
+  },
+  {
+   "text": "todos",
+   "timestamp": [
+    35.48,
+    35.8
+   ]
+  },
+  {
+   "text": "bajan.",
+   "timestamp": [
+    35.8,
+    36.18
+   ]
+  },
+  {
+   "text": "Haiku",
+   "timestamp": [
+    36.55,
+    36.95
+   ]
+  },
+  {
+   "text": "queda",
+   "timestamp": [
+    36.95,
+    37.19
+   ]
+  },
+  {
+   "text": "en",
+   "timestamp": [
+    37.19,
+    37.28
+   ]
+  },
+  {
+   "text": "86.7,",
+   "timestamp": [
+    37.29,
+    37.92
+   ]
+  },
+  {
+   "text": "Sonnet",
+   "timestamp": [
+    39.06,
+    39.49
+   ]
+  },
+  {
+   "text": "en",
+   "timestamp": [
+    39.54,
+    39.65
+   ]
+  },
+  {
+   "text": "85,",
+   "timestamp": [
+    39.65,
+    40.46
+   ]
+  },
+  {
+   "text": "y",
+   "timestamp": [
+    40.9,
+    41.0
+   ]
+  },
+  {
+   "text": "Quen",
+   "timestamp": [
+    41.0,
+    41.29
+   ]
+  },
+  {
+   "text": "4",
+   "timestamp": [
+    41.3,
+    41.74
+   ]
+  },
+  {
+   "text": "en",
+   "timestamp": [
+    41.83,
+    41.95
+   ]
+  },
+  {
+   "text": "79.",
+   "timestamp": [
+    41.95,
+    42.75
+   ]
+  },
+  {
+   "text": "Bueno,",
+   "timestamp": [
+    43.59,
+    44.0
+   ]
+  },
+  {
+   "text": "salió",
+   "timestamp": [
+    44.1,
+    44.43
+   ]
+  },
+  {
+   "text": "Quen",
+   "timestamp": [
+    44.43,
+    44.72
+   ]
+  },
+  {
+   "text": "4,",
+   "timestamp": [
+    44.72,
+    44.97
+   ]
+  },
+  {
+   "text": "y",
+   "timestamp": [
+    45.41,
+    45.52
+   ]
+  },
+  {
+   "text": "esta",
+   "timestamp": [
+    45.52,
+    45.8
+   ]
+  },
+  {
+   "text": "vez",
+   "timestamp": [
+    45.8,
+    45.97
+   ]
+  },
+  {
+   "text": "sí",
+   "timestamp": [
+    45.97,
+    46.21
+   ]
+  },
+  {
+   "text": "lo",
+   "timestamp": [
+    46.21,
+    46.34
+   ]
+  },
+  {
+   "text": "puse",
+   "timestamp": [
+    46.34,
+    46.65
+   ]
+  },
+  {
+   "text": "frente",
+   "timestamp": [
+    46.65,
+    46.95
+   ]
+  },
+  {
+   "text": "a",
+   "timestamp": [
+    46.95,
+    47.02
+   ]
+  },
+  {
+   "text": "frente",
+   "timestamp": [
+    47.02,
+    47.39
+   ]
+  },
+  {
+   "text": "con",
+   "timestamp": [
+    47.39,
+    47.59
+   ]
+  },
+  {
+   "text": "Haiku",
+   "timestamp": [
+    47.59,
+    48.03
+   ]
+  },
+  {
+   "text": "y",
+   "timestamp": [
+    48.03,
+    48.1
+   ]
+  },
+  {
+   "text": "con",
+   "timestamp": [
+    48.1,
+    48.31
+   ]
+  },
+  {
+   "text": "Sonnet.",
+   "timestamp": [
+    48.31,
+    48.7
+   ]
+  },
+  {
+   "text": "Ahora,",
+   "timestamp": [
+    49.15,
+    49.56
+   ]
+  },
+  {
+   "text": "este",
+   "timestamp": [
+    49.6,
+    49.88
+   ]
+  },
+  {
+   "text": "video",
+   "timestamp": [
+    49.88,
+    50.19
+   ]
+  },
+  {
+   "text": "tiene",
+   "timestamp": [
+    50.19,
+    50.43
+   ]
+  },
+  {
+   "text": "otras",
+   "timestamp": [
+    50.43,
+    50.77
+   ]
+  },
+  {
+   "text": "reglas.",
+   "timestamp": [
+    50.77,
+    51.25
+   ]
+  },
+  {
+   "text": "En",
+   "timestamp": [
+    51.69,
+    51.81
+   ]
+  },
+  {
+   "text": "el",
+   "timestamp": [
+    51.81,
+    51.93
+   ]
+  },
+  {
+   "text": "anterior",
+   "timestamp": [
+    51.93,
+    52.36
+   ]
+  },
+  {
+   "text": "me",
+   "timestamp": [
+    52.36,
+    52.48
+   ]
+  },
+  {
+   "text": "puse",
+   "timestamp": [
+    52.48,
+    52.74
+   ]
+  },
+  {
+   "text": "un",
+   "timestamp": [
+    52.74,
+    52.84
+   ]
+  },
+  {
+   "text": "límite",
+   "timestamp": [
+    52.84,
+    53.21
+   ]
+  },
+  {
+   "text": "estricto:",
+   "timestamp": [
+    53.21,
+    53.82
+   ]
+  },
+  {
+   "text": "todo",
+   "timestamp": [
+    54.22,
+    54.48
+   ]
+  },
+  {
+   "text": "dentro",
+   "timestamp": [
+    54.48,
+    54.79
+   ]
+  },
+  {
+   "text": "de",
+   "timestamp": [
+    54.79,
+    54.86
+   ]
+  },
+  {
+   "text": "una",
+   "timestamp": [
+    54.86,
+    55.03
+   ]
+  },
+  {
+   "text": "tarjeta",
+   "timestamp": [
+    55.03,
+    55.45
+   ]
+  },
+  {
+   "text": "de",
+   "timestamp": [
+    55.45,
+    55.54
+   ]
+  },
+  {
+   "text": "32",
+   "timestamp": [
+    55.54,
+    56.1
+   ]
+  },
+  {
+   "text": "GB,",
+   "timestamp": [
+    56.11,
+    56.61
+   ]
+  },
+  {
+   "text": "nada",
+   "timestamp": [
+    56.86,
+    57.15
+   ]
+  },
+  {
+   "text": "en",
+   "timestamp": [
+    57.15,
+    57.27
+   ]
+  },
+  {
+   "text": "la",
+   "timestamp": [
+    57.27,
+    57.4
+   ]
+  },
+  {
+   "text": "RAM.",
+   "timestamp": [
+    57.4,
+    57.69
+   ]
+  },
+  {
+   "text": "Aquí",
+   "timestamp": [
+    58.16,
+    58.46
+   ]
+  },
+  {
+   "text": "no,",
+   "timestamp": [
+    58.47,
+    58.74
+   ]
+  },
+  {
+   "text": "porque",
+   "timestamp": [
+    59.12,
+    59.34
+   ]
+  },
+  {
+   "text": "una",
+   "timestamp": [
+    59.34,
+    59.51
+   ]
+  },
+  {
+   "text": "parte",
+   "timestamp": [
+    59.51,
+    59.81
+   ]
+  },
+  {
+   "text": "de",
+   "timestamp": [
+    59.81,
+    59.9
+   ]
+  },
+  {
+   "text": "Quen",
+   "timestamp": [
+    59.9,
+    60.18
+   ]
+  },
+  {
+   "text": "Quen",
+   "timestamp": [
+    60.18,
+    60.42
+   ]
+  },
+  {
+   "text": "4",
+   "timestamp": [
+    60.42,
+    60.65
+   ]
+  },
+  {
+   "text": "está",
+   "timestamp": [
+    60.65,
+    60.89
+   ]
+  },
+  {
+   "text": "diseñada",
+   "timestamp": [
+    60.89,
+    61.39
+   ]
+  },
+  {
+   "text": "para",
+   "timestamp": [
+    61.39,
+    61.6
+   ]
+  },
+  {
+   "text": "vivir",
+   "timestamp": [
+    61.6,
+    61.87
+   ]
+  },
+  {
+   "text": "fuera",
+   "timestamp": [
+    61.87,
+    62.19
+   ]
+  },
+  {
+   "text": "de",
+   "timestamp": [
+    62.19,
+    62.26
+   ]
+  },
+  {
+   "text": "la",
+   "timestamp": [
+    62.26,
+    62.35
+   ]
+  },
+  {
+   "text": "tarjeta.",
+   "timestamp": [
+    62.35,
+    62.88
+   ]
+  },
+  {
+   "text": "En",
+   "timestamp": [
+    63.28,
+    63.4
+   ]
+  },
+  {
+   "text": "un",
+   "timestamp": [
+    63.4,
+    63.53
+   ]
+  },
+  {
+   "text": "momento",
+   "timestamp": [
+    63.53,
+    63.91
+   ]
+  },
+  {
+   "text": "te",
+   "timestamp": [
+    63.91,
+    64.0
+   ]
+  },
+  {
+   "text": "explico",
+   "timestamp": [
+    64.0,
+    64.41
+   ]
+  },
+  {
+   "text": "por",
+   "timestamp": [
+    64.42,
+    64.58
+   ]
+  },
+  {
+   "text": "qué",
+   "timestamp": [
+    64.58,
+    64.79
+   ]
+  },
+  {
+   "text": "eso",
+   "timestamp": [
+    64.79,
+    64.99
+   ]
+  },
+  {
+   "text": "no",
+   "timestamp": [
+    64.99,
+    65.12
+   ]
+  },
+  {
+   "text": "es",
+   "timestamp": [
+    65.12,
+    65.24
+   ]
+  },
+  {
+   "text": "hacer",
+   "timestamp": [
+    65.24,
+    65.48
+   ]
+  },
+  {
+   "text": "trampa.",
+   "timestamp": [
+    65.48,
+    65.92
+   ]
+  },
+  {
+   "text": "El",
+   "timestamp": [
+    66.99,
+    67.13
+   ]
+  },
+  {
+   "text": "resultado",
+   "timestamp": [
+    67.13,
+    67.64
+   ]
+  },
+  {
+   "text": "lo",
+   "timestamp": [
+    67.64,
+    67.75
+   ]
+  },
+  {
+   "text": "medí.",
+   "timestamp": [
+    67.75,
+    68.15
+   ]
+  },
+  {
+   "text": "Con",
+   "timestamp": [
+    68.51,
+    68.67
+   ]
+  },
+  {
+   "text": "131.000",
+   "timestamp": [
+    68.67,
+    69.67
+   ]
+  },
+  {
+   "text": "tokens.",
+   "timestamp": [
+    69.67,
+    70.0
+   ]
+  }
+ ],
+ "prompt_tokens": [
+  "▁",
+  "<|startofcontext|>",
+  "<|startoftranscript|>",
+  "<|pnc|>",
+  "<|verbatim|>",
+  "<|es|>"
+ ],
+ "formas": {
+  "audio": [
+   1120000
+  ],
+  "input_features": [
+   3,
+   3351,
+   128
+  ],
+  "attention_mask": [
+   3,
+   3351
+  ],
+  "decoder_input_ids": [
+   3,
+   6
+  ],
+  "enc.subsampler": [
+   3,
+   419,
+   1280
+  ],
+  "enc.layer00": [
+   3,
+   419,
+   1280
+  ],
+  "enc.layer01": [
+   3,
+   419,
+   1280
+  ],
+  "enc.layer02": [
+   3,
+   419,
+   1280
+  ],
+  "enc.layer08": [
+   3,
+   419,
+   1280
+  ],
+  "enc.layer23": [
+   3,
+   419,
+   1280
+  ],
+  "enc.layer24": [
+   3,
+   419,
+   1280
+  ],
+  "enc.layer35": [
+   3,
+   419,
+   1280
+  ],
+  "enc.layer47": [
+   3,
+   419,
+   1280
+  ],
+  "enc.out": [
+   3,
+   419,
+   1280
+  ],
+  "enc.out_mask": [
+   3,
+   419
+  ],
+  "proyector": [
+   3,
+   419,
+   1024
+  ],
+  "tokens": [
+   3,
+   163
+  ],
+  "logits": [
+   3,
+   163,
+   16384
+  ],
+  "alineacion.word_boundary_logits": [
+   3,
+   3351,
+   2
+  ],
+  "alineacion.word_timestamp_logits": [
+   3,
+   419,
+   14965
+  ]
+ },
+ "dtype_modelo": "bfloat16",
+ "dither": 0.0
+}

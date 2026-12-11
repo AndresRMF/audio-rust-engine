@@ -1,0 +1,715 @@
+{
+ "texto": "Los n-gramas. Un n-grama es un trozo de dos o tres palabras seguidas, como de lo que o en código return self. Quen 4 trae una tabla gigante con unos 10 millones de esos trozos, y para cada uno, una ficha ya aprendida. Cuando lee, mira las últimas palabras, saca su ficha de la tabla y la suma a lo que viene pensando. Es memoria de frases comunes que no hay que volver a calcular. ¿Y por qué importa? Porque esa tabla no hace cálculos.",
+ "textos_por_trozo": [
+  "Los n-gramas. Un n-grama es un trozo de dos o tres palabras seguidas, como de lo que o en código return self. Quen 4 trae una tabla gigante con unos 10 millones de esos trozos, y para cada uno, una ficha ya aprendida. Cuando lee, mira las últimas palabras, saca su ficha de la tabla y la suma a lo que viene pensando. Es memoria de frases comunes que no hay que volver a calcular. ¿Y por qué importa? Porque esa tabla no hace cálculos."
+ ],
+ "audio_chunk_index": [
+  [
+   0,
+   null
+  ]
+ ],
+ "palabras": [
+  {
+   "text": "Los",
+   "timestamp": [
+    0.08,
+    0.32
+   ]
+  },
+  {
+   "text": "n-gramas.",
+   "timestamp": [
+    0.42,
+    1.21
+   ]
+  },
+  {
+   "text": "Un",
+   "timestamp": [
+    1.73,
+    1.88
+   ]
+  },
+  {
+   "text": "n-grama",
+   "timestamp": [
+    1.88,
+    2.4
+   ]
+  },
+  {
+   "text": "es",
+   "timestamp": [
+    2.4,
+    2.54
+   ]
+  },
+  {
+   "text": "un",
+   "timestamp": [
+    2.54,
+    2.65
+   ]
+  },
+  {
+   "text": "trozo",
+   "timestamp": [
+    2.65,
+    3.01
+   ]
+  },
+  {
+   "text": "de",
+   "timestamp": [
+    3.01,
+    3.15
+   ]
+  },
+  {
+   "text": "dos",
+   "timestamp": [
+    3.15,
+    3.42
+   ]
+  },
+  {
+   "text": "o",
+   "timestamp": [
+    3.42,
+    3.49
+   ]
+  },
+  {
+   "text": "tres",
+   "timestamp": [
+    3.49,
+    3.75
+   ]
+  },
+  {
+   "text": "palabras",
+   "timestamp": [
+    3.75,
+    4.2
+   ]
+  },
+  {
+   "text": "seguidas,",
+   "timestamp": [
+    4.2,
+    4.81
+   ]
+  },
+  {
+   "text": "como",
+   "timestamp": [
+    5.11,
+    5.47
+   ]
+  },
+  {
+   "text": "de",
+   "timestamp": [
+    5.93,
+    6.02
+   ]
+  },
+  {
+   "text": "lo",
+   "timestamp": [
+    6.02,
+    6.19
+   ]
+  },
+  {
+   "text": "que",
+   "timestamp": [
+    6.19,
+    6.63
+   ]
+  },
+  {
+   "text": "o",
+   "timestamp": [
+    6.96,
+    7.24
+   ]
+  },
+  {
+   "text": "en",
+   "timestamp": [
+    7.32,
+    7.46
+   ]
+  },
+  {
+   "text": "código",
+   "timestamp": [
+    7.46,
+    7.96
+   ]
+  },
+  {
+   "text": "return",
+   "timestamp": [
+    8.25,
+    8.66
+   ]
+  },
+  {
+   "text": "self.",
+   "timestamp": [
+    8.66,
+    9.12
+   ]
+  },
+  {
+   "text": "Quen",
+   "timestamp": [
+    9.5,
+    9.76
+   ]
+  },
+  {
+   "text": "4",
+   "timestamp": [
+    9.76,
+    10.29
+   ]
+  },
+  {
+   "text": "trae",
+   "timestamp": [
+    10.58,
+    10.75
+   ]
+  },
+  {
+   "text": "una",
+   "timestamp": [
+    10.75,
+    10.94
+   ]
+  },
+  {
+   "text": "tabla",
+   "timestamp": [
+    10.94,
+    11.22
+   ]
+  },
+  {
+   "text": "gigante",
+   "timestamp": [
+    11.22,
+    11.76
+   ]
+  },
+  {
+   "text": "con",
+   "timestamp": [
+    11.76,
+    11.93
+   ]
+  },
+  {
+   "text": "unos",
+   "timestamp": [
+    11.93,
+    12.19
+   ]
+  },
+  {
+   "text": "10",
+   "timestamp": [
+    12.19,
+    12.49
+   ]
+  },
+  {
+   "text": "millones",
+   "timestamp": [
+    12.49,
+    13.01
+   ]
+  },
+  {
+   "text": "de",
+   "timestamp": [
+    13.01,
+    13.13
+   ]
+  },
+  {
+   "text": "esos",
+   "timestamp": [
+    13.13,
+    13.38
+   ]
+  },
+  {
+   "text": "trozos,",
+   "timestamp": [
+    13.38,
+    13.95
+   ]
+  },
+  {
+   "text": "y",
+   "timestamp": [
+    14.26,
+    14.35
+   ]
+  },
+  {
+   "text": "para",
+   "timestamp": [
+    14.35,
+    14.57
+   ]
+  },
+  {
+   "text": "cada",
+   "timestamp": [
+    14.57,
+    14.86
+   ]
+  },
+  {
+   "text": "uno,",
+   "timestamp": [
+    14.86,
+    15.24
+   ]
+  },
+  {
+   "text": "una",
+   "timestamp": [
+    15.58,
+    15.78
+   ]
+  },
+  {
+   "text": "ficha",
+   "timestamp": [
+    15.78,
+    16.18
+   ]
+  },
+  {
+   "text": "ya",
+   "timestamp": [
+    16.18,
+    16.36
+   ]
+  },
+  {
+   "text": "aprendida.",
+   "timestamp": [
+    16.36,
+    16.95
+   ]
+  },
+  {
+   "text": "Cuando",
+   "timestamp": [
+    17.33,
+    17.61
+   ]
+  },
+  {
+   "text": "lee,",
+   "timestamp": [
+    17.61,
+    17.98
+   ]
+  },
+  {
+   "text": "mira",
+   "timestamp": [
+    17.98,
+    18.22
+   ]
+  },
+  {
+   "text": "las",
+   "timestamp": [
+    18.22,
+    18.41
+   ]
+  },
+  {
+   "text": "últimas",
+   "timestamp": [
+    18.41,
+    18.77
+   ]
+  },
+  {
+   "text": "palabras,",
+   "timestamp": [
+    18.77,
+    19.44
+   ]
+  },
+  {
+   "text": "saca",
+   "timestamp": [
+    19.8,
+    20.09
+   ]
+  },
+  {
+   "text": "su",
+   "timestamp": [
+    20.09,
+    20.22
+   ]
+  },
+  {
+   "text": "ficha",
+   "timestamp": [
+    20.22,
+    20.54
+   ]
+  },
+  {
+   "text": "de",
+   "timestamp": [
+    20.54,
+    20.61
+   ]
+  },
+  {
+   "text": "la",
+   "timestamp": [
+    20.61,
+    20.73
+   ]
+  },
+  {
+   "text": "tabla",
+   "timestamp": [
+    20.73,
+    21.18
+   ]
+  },
+  {
+   "text": "y",
+   "timestamp": [
+    21.23,
+    21.33
+   ]
+  },
+  {
+   "text": "la",
+   "timestamp": [
+    21.33,
+    21.46
+   ]
+  },
+  {
+   "text": "suma",
+   "timestamp": [
+    21.46,
+    21.86
+   ]
+  },
+  {
+   "text": "a",
+   "timestamp": [
+    21.86,
+    21.92
+   ]
+  },
+  {
+   "text": "lo",
+   "timestamp": [
+    21.92,
+    22.03
+   ]
+  },
+  {
+   "text": "que",
+   "timestamp": [
+    22.03,
+    22.18
+   ]
+  },
+  {
+   "text": "viene",
+   "timestamp": [
+    22.18,
+    22.42
+   ]
+  },
+  {
+   "text": "pensando.",
+   "timestamp": [
+    22.42,
+    23.02
+   ]
+  },
+  {
+   "text": "Es",
+   "timestamp": [
+    23.33,
+    23.47
+   ]
+  },
+  {
+   "text": "memoria",
+   "timestamp": [
+    23.47,
+    23.86
+   ]
+  },
+  {
+   "text": "de",
+   "timestamp": [
+    23.86,
+    23.93
+   ]
+  },
+  {
+   "text": "frases",
+   "timestamp": [
+    23.93,
+    24.3
+   ]
+  },
+  {
+   "text": "comunes",
+   "timestamp": [
+    24.3,
+    24.86
+   ]
+  },
+  {
+   "text": "que",
+   "timestamp": [
+    25.11,
+    25.22
+   ]
+  },
+  {
+   "text": "no",
+   "timestamp": [
+    25.22,
+    25.38
+   ]
+  },
+  {
+   "text": "hay",
+   "timestamp": [
+    25.38,
+    25.49
+   ]
+  },
+  {
+   "text": "que",
+   "timestamp": [
+    25.49,
+    25.61
+   ]
+  },
+  {
+   "text": "volver",
+   "timestamp": [
+    25.61,
+    25.88
+   ]
+  },
+  {
+   "text": "a",
+   "timestamp": [
+    25.88,
+    25.96
+   ]
+  },
+  {
+   "text": "calcular.",
+   "timestamp": [
+    25.96,
+    26.45
+   ]
+  },
+  {
+   "text": "¿Y",
+   "timestamp": [
+    27.39,
+    27.51
+   ]
+  },
+  {
+   "text": "por",
+   "timestamp": [
+    27.51,
+    27.68
+   ]
+  },
+  {
+   "text": "qué",
+   "timestamp": [
+    27.68,
+    27.82
+   ]
+  },
+  {
+   "text": "importa?",
+   "timestamp": [
+    27.82,
+    28.37
+   ]
+  },
+  {
+   "text": "Porque",
+   "timestamp": [
+    28.69,
+    28.93
+   ]
+  },
+  {
+   "text": "esa",
+   "timestamp": [
+    28.93,
+    29.14
+   ]
+  },
+  {
+   "text": "tabla",
+   "timestamp": [
+    29.14,
+    29.42
+   ]
+  },
+  {
+   "text": "no",
+   "timestamp": [
+    29.42,
+    29.53
+   ]
+  },
+  {
+   "text": "hace",
+   "timestamp": [
+    29.53,
+    29.61
+   ]
+  },
+  {
+   "text": "cálculos.",
+   "timestamp": [
+    29.61,
+    30.0
+   ]
+  }
+ ],
+ "prompt_tokens": [
+  "▁",
+  "<|startofcontext|>",
+  "<|startoftranscript|>",
+  "<|pnc|>",
+  "<|verbatim|>",
+  "<|es|>"
+ ],
+ "formas": {
+  "audio": [
+   480000
+  ],
+  "input_features": [
+   1,
+   3001,
+   128
+  ],
+  "attention_mask": [
+   1,
+   3001
+  ],
+  "decoder_input_ids": [
+   1,
+   6
+  ],
+  "enc.subsampler": [
+   1,
+   376,
+   1280
+  ],
+  "enc.layer00": [
+   1,
+   376,
+   1280
+  ],
+  "enc.layer01": [
+   1,
+   376,
+   1280
+  ],
+  "enc.layer02": [
+   1,
+   376,
+   1280
+  ],
+  "enc.layer08": [
+   1,
+   376,
+   1280
+  ],
+  "enc.layer23": [
+   1,
+   376,
+   1280
+  ],
+  "enc.layer24": [
+   1,
+   376,
+   1280
+  ],
+  "enc.layer35": [
+   1,
+   376,
+   1280
+  ],
+  "enc.layer47": [
+   1,
+   376,
+   1280
+  ],
+  "enc.out": [
+   1,
+   376,
+   1280
+  ],
+  "enc.out_mask": [
+   1,
+   376
+  ],
+  "proyector": [
+   1,
+   376,
+   1024
+  ],
+  "tokens": [
+   1,
+   147
+  ],
+  "logits": [
+   1,
+   147,
+   16384
+  ],
+  "alineacion.word_boundary_logits": [
+   1,
+   3001,
+   2
+  ],
+  "alineacion.word_timestamp_logits": [
+   1,
+   376,
+   14965
+  ]
+ },
+ "dtype_modelo": "bfloat16",
+ "dither": 0.0
+}

@@ -1,0 +1,17 @@
+[package]
+name = "motor-tts"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "motor-tts"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1.0.105"
+candle-core = { version = "0.11.1", features = ["cuda"] }
+candle-nn = { version = "0.11.1", features = ["cuda"] }
+safetensors = "0.8.0"
+serde_json = "1.0.157"
+tokenizers = { version = "0.23.2", default-features = false, features = ["onig"] }
+

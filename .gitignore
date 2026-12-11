@@ -1,0 +1,14 @@
+target/
+__pycache__/
+*.pyc
+models/
+voices/
+samples/
+*.wav
+*.mp3
+*.flac
+*.pcm
+*.safetensors
+*.npy
+*.pt
+*.bin

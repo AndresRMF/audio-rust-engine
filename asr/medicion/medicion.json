@@ -1,0 +1,184 @@
+{
+ "carga_ms": 1212,
+ "leer_wav_12min_ms": 106.9,
+ "leer_ogg_12min_ms": 526.21,
+ "voz_5s": {
+  "audio_s": 5.0,
+  "features_ms": 2.05,
+  "features_solo_extractor_ms": 1.61,
+  "a_gpu_ms": 8.95,
+  "trozos": 1,
+  "marcos": 501,
+  "texto": {
+   "generate_total_ms": 188.72,
+   "encoder_ms": 55.82,
+   "decoder_pasos": 18,
+   "decoder_paso_ms": 6.75,
+   "decoder_total_ms": 127.4,
+   "tokens_salida": 24
+  },
+  "decode_texto_ms": 0.04,
+  "con_palabras": {
+   "generate_total_ms": 198.1,
+   "encoder_ms": 57.2,
+   "decoder_pasos": 18,
+   "decoder_paso_ms": 6.693,
+   "decoder_total_ms": 124.8,
+   "tokens_salida": 24
+  },
+  "alinear_ms": 3.21,
+  "compilado_total_ms": 98.29,
+  "kernels_encoder": {
+   "gpu_total_ms": 18.7,
+   "por_categoria_%": {
+    "matrices (GEMM)": 62.6,
+    "elementales (silu, suma, rope, mul…)": 22.0,
+    "copias": 8.1,
+    "reducciones": 5.5,
+    "convolución": 1.0,
+    "normalización": 0.9
+   },
+   "top10_ms": {
+    "void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_32x32_64x2_tn_align8>": 4.64,
+    "void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_32x32_128x2_tn_align8": 4.54,
+    "void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl_nocast<at::native:": 1.95,
+    "void cutlass::Kernel2<cutlass_75_tensorop_bf16_s1688gemm_bf16_64x64_nn_align1>(cutlass_75_": 1.94,
+    "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::MeanOps<flo": 0.91,
+    "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::Tenso": 0.75,
+    "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native:": 0.46,
+    "void at::native::vectorized_elementwise_kernel<4, at::native::bfloat16_copy_kernel_cuda(at": 0.33,
+    "void at::native::vectorized_elementwise_kernel<4, at::native::(anonymous namespace)::pow_t": 0.33,
+    "void at::native::vectorized_elementwise_kernel<4, at::native::rsqrt_kernel_cuda(at::Tensor": 0.31
+   }
+  },
+  "kernels_generate": {
+   "gpu_total_ms": 46.52,
+   "por_categoria_%": {
+    "matrices (GEMM)": 54.7,
+    "elementales (silu, suma, rope, mul…)": 26.5,
+    "copias": 11.6,
+    "reducciones": 6.5,
+    "convolución": 0.4,
+    "normalización": 0.3
+   },
+   "top10_ms": {
+    "std::enable_if<!(false), void>::type internal::gemvx::kernel<int, int, __nv_bfloat16, __nv": 11.24,
+    "void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_32x32_128x2_tn_align8": 4.88,
+    "void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_32x32_64x2_tn_align8>": 4.74,
+    "void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl_nocast<at::native:": 4.27,
+    "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::MeanOps<flo": 2.73,
+    "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::Tenso": 2.54,
+    "void cutlass::Kernel2<cutlass_75_tensorop_bf16_s1688gemm_bf16_64x64_nn_align1>(cutlass_75_": 1.93,
+    "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native:": 1.74,
+    "void at::native::vectorized_elementwise_kernel<4, at::native::bfloat16_copy_kernel_cuda(at": 1.24,
+    "void at::native::vectorized_elementwise_kernel<4, at::native::rsqrt_kernel_cuda(at::Tensor": 1.24
+   }
+  }
+ },
+ "voz_30s": {
+  "audio_s": 30.0,
+  "features_ms": 16.41,
+  "features_solo_extractor_ms": 16.98,
+  "a_gpu_ms": 18.5,
+  "trozos": 1,
+  "marcos": 3001,
+  "texto": {
+   "generate_total_ms": 1128.41,
+   "encoder_ms": 57.72,
+   "decoder_pasos": 141,
+   "decoder_paso_ms": 6.995,
+   "decoder_total_ms": 999.7,
+   "tokens_salida": 147
+  },
+  "decode_texto_ms": 0.1,
+  "con_palabras": {
+   "generate_total_ms": 1112.92,
+   "encoder_ms": 56.76,
+   "decoder_pasos": 141,
+   "decoder_paso_ms": 6.929,
+   "decoder_total_ms": 987.0,
+   "tokens_salida": 147
+  },
+  "alinear_ms": 15.05,
+  "compilado_total_ms": 259.82
+ },
+ "ventana_5min": {
+  "audio_s": 300.0,
+  "features_ms": 229.41,
+  "features_solo_extractor_ms": 230.66,
+  "a_gpu_ms": 245.74,
+  "trozos": 9,
+  "marcos": 3481,
+  "texto": {
+   "generate_total_ms": 1603.96,
+   "encoder_ms": 264.06,
+   "decoder_pasos": 169,
+   "decoder_paso_ms": 7.352,
+   "decoder_total_ms": 1252.8,
+   "tokens_salida": 175
+  },
+  "decode_texto_ms": 0.71,
+  "con_palabras": {
+   "generate_total_ms": 1621.96,
+   "encoder_ms": 261.87,
+   "decoder_pasos": 169,
+   "decoder_paso_ms": 7.359,
+   "decoder_total_ms": 1252.4,
+   "tokens_salida": 175
+  },
+  "alinear_ms": 69.41,
+  "kernels_encoder": {
+   "gpu_total_ms": 257.99,
+   "por_categoria_%": {
+    "matrices (GEMM)": 61.1,
+    "elementales (silu, suma, rope, mul…)": 27.6,
+    "copias": 7.1,
+    "convolución": 2.7,
+    "reducciones": 1.2,
+    "normalización": 0.3
+   },
+   "top10_ms": {
+    "void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8": 105.46,
+    "void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_bf16_128x256_32x3_nn_align2>(cut": 36.15,
+    "void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl_nocast<at::native:": 29.3,
+    "fmha_cutlassF_bf16_aligned_32x128_gmem_sm80(PyTorchMemEffAttention::AttentionKernel<cutlas": 13.28,
+    "void at::native::vectorized_elementwise_kernel<4, at::native::BinaryFunctor<c10::BFloat16,": 13.18,
+    "void at::native::vectorized_elementwise_kernel<4, at::native::(anonymous namespace)::silu_": 12.11,
+    "void at::native::vectorized_elementwise_kernel<4, at::native::(anonymous namespace)::pow_t": 7.35,
+    "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::Tenso": 5.48,
+    "void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<c10::BFloat1": 5.18,
+    "void at::native::(anonymous namespace)::conv_depthwise2d_forward_kernel_generic<c10::BFloa": 4.79
+   }
+  },
+  "kernels_generate": {
+   "gpu_total_ms": 630.17,
+   "por_categoria_%": {
+    "matrices (GEMM)": 58.4,
+    "elementales (silu, suma, rope, mul…)": 26.0,
+    "copias": 10.2,
+    "reducciones": 4.2,
+    "convolución": 1.1,
+    "normalización": 0.1
+   },
+   "top10_ms": {
+    "void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8": 139.28,
+    "void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8": 114.32,
+    "void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl_nocast<at::native:": 66.65,
+    "fmha_cutlassF_bf16_aligned_64x128_rf_sm80(PyTorchMemEffAttention::AttentionKernel<cutlass:": 56.08,
+    "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::MeanOps<flo": 23.89,
+    "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::Tenso": 23.42,
+    "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native:": 17.86,
+    "void at::native::vectorized_elementwise_kernel<4, at::native::BinaryFunctor<c10::BFloat16,": 17.06,
+    "void at::native::vectorized_elementwise_kernel<4, at::native::(anonymous namespace)::pow_t": 16.43,
+    "void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_bf16_128x256_32x3_nn_align2>(cut": 15.52
+   }
+  }
+ },
+ "vram_pico_mib": 5539,
+ "pesos_mib": 4136,
+ "params_M": {
+  "encoder": 1974,
+  "decoder": 151,
+  "total": 2147
+ }
+}

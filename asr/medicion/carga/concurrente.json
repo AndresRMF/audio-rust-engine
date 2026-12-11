@@ -1,0 +1,56 @@
+{
+ "voz x1": {
+  "p50": 39,
+  "max": 39,
+  "pared": 40
+ },
+ "voz x2": {
+  "p50": 60,
+  "max": 79,
+  "pared": 80
+ },
+ "voz x4": {
+  "p50": 95,
+  "max": 95,
+  "pared": 96
+ },
+ "voz x8": {
+  "p50": 110,
+  "max": 111,
+  "pared": 112
+ },
+ "voz x16": {
+  "p50": 124,
+  "max": 193,
+  "pared": 196
+ },
+ "archivo 1 min x1": {
+  "p50": 288,
+  "max": 288,
+  "pared": 288
+ },
+ "archivo 1 min x4": {
+  "p50": 629,
+  "max": 630,
+  "pared": 632
+ },
+ "archivo 1 min x8": {
+  "p50": 699,
+  "max": 1044,
+  "pared": 1046
+ },
+ "mezcla": {
+  "largo 12 min con palabras": 2257,
+  "pared": 2257,
+  "voz": {
+   "p50": 49,
+   "max": 90
+  },
+  "1 min": {
+   "p50": 1206,
+   "max": 1682
+  }
+ },
+ "palabras del largo iguales en la mezcla": true,
+ "textos distintos al pedido solo": 0
+}
