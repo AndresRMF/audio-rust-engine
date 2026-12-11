@@ -58,3 +58,10 @@ Model paths are constants that point to `models/cohere-transcribe-2b` and `model
 working directory); download the weights from Hugging Face. The TTS voice encoder and the reference scripts in
 `tts/referencia/` use the PyTorch implementation in `tts/referencia/higgs_pytorch.py`. Weights and audio are not
 included.
+
+## License
+
+The code in this repository is released under the [MIT License](LICENSE).
+
+The model weights are **not** included and are not covered by this license. Cohere Transcribe and Higgs TTS are
+distributed by their authors under their own licenses; anyone who downloads them must follow those terms.
